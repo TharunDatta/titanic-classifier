@@ -9,4 +9,4 @@
 - Depth-12 train/test gap: 13.9 percentage points. Deeper trees can learn training-specific patterns; generalization need not improve.
 - Limitations: The historical training subset is small, some ages are missing, observed associations may reflect unmeasured confounding, and the probabilities are not calibrated for decisions about real people. Tree impurity importance is not causal. Depth 4 was predefined; test curves are illustrative only.
 
-The complete pipeline is saved (`model.joblib`) for Project 5, with its feature order and version in `model_metadata.json`.
+The complete pipeline is saved (`model.joblib`) for the interactive survival app, with its feature order and version in `model_metadata.json`.
