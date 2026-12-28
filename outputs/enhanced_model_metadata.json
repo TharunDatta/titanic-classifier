@@ -1,0 +1,38 @@
+{
+  "features": [
+    "pclass",
+    "sex",
+    "age",
+    "fare"
+  ],
+  "encoding": {
+    "male": 0,
+    "female": 1
+  },
+  "target": "survived",
+  "model_name": "HistGradientBoostingClassifier",
+  "configuration": "hist_leaf9",
+  "feature_set": "guide",
+  "training_rows": 712,
+  "test_rows": 179,
+  "training_accuracy": 0.9058988764044944,
+  "test_accuracy": 0.8044692737430168,
+  "baseline_accuracy": 0.6145251396648045,
+  "guide_tree_test_accuracy": 0.776536312849162,
+  "mean_cv_accuracy": 0.8286368561016448,
+  "cv_std_accuracy": 0.019010614867594654,
+  "configurations_evaluated": 52,
+  "probability_mse": 0.15287204897696727,
+  "confusion_matrix": [
+    [
+      97,
+      13
+    ],
+    [
+      22,
+      47
+    ]
+  ],
+  "sklearn_version": "1.9.1",
+  "model_sha256": "22f4d0404c866a531a2ffd3d27d35261ea4f9a96b466d7646280f3a7fa85c256"
+}

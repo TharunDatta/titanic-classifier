@@ -1,0 +1,38 @@
+{
+  "features": [
+    "pclass",
+    "sex",
+    "age",
+    "fare"
+  ],
+  "encoding": {
+    "male": 0,
+    "female": 1
+  },
+  "target": "survived",
+  "tree_max_depth": 4,
+  "training_rows": 712,
+  "test_rows": 179,
+  "test_accuracy": 0.776536312849162,
+  "train_accuracy": 0.8314606741573034,
+  "baseline_accuracy": 0.6145251396648045,
+  "probability_mse": 0.1542042948326625,
+  "confusion_matrix": [
+    [
+      105,
+      5
+    ],
+    [
+      35,
+      34
+    ]
+  ],
+  "feature_importance": {
+    "sex": 0.5985697846603952,
+    "pclass": 0.20820859258861596,
+    "fare": 0.09881506230707113,
+    "age": 0.0944065604439176
+  },
+  "sklearn_version": "1.9.1",
+  "model_sha256": "613536ee7b218702811cc9a3c2f672a79eba5dccaaa665e9f4df4116d919e7df"
+}
